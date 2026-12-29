@@ -28,3 +28,14 @@ npx wp-scripts build src/index.js --output-path=build
 ```
 
 Then activate the plugin and add the "Latest Posts (Sample)" block.
+
+
+## Author
+
+**Gururaj (Guru) Bilagi** — Senior WordPress & Frontend Engineer | WordPress VIP, Gutenberg (React), WooCommerce, ACF Pro | PHP, REST/GraphQL, Technical SEO/AEO, AI Web Solutions.
+
+- GitHub: https://github.com/gurubilagim
+- LinkedIn: https://www.linkedin.com/in/guru-bilagi
+- Contact: guru.bilagi.m@gmail.com
+
+Topics: `wordpress` · `gutenberg` · `react` · `php`
